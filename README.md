@@ -1,2 +1,2 @@
-# aws-data-and-ai-playground
-Exemplos de códigos e implementações práticas focadas no ecossistema de Dados e IA da AWS
+# AWS Data and AI Playground
+Bem-vindo ao meu laboratório de experimentação na AWS. Este repositório reúne exemplos de implementações práticas, e códigos de suporte para meus posts e artigos técnicos, focando no ecossistema de **Dados e Inteligência Artificial**.
